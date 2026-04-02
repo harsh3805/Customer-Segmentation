@@ -1,0 +1,10 @@
+# run command
+
+"pip install streamlit"
+
+
+# To run app.py 
+
+</> bash
+
+    " streamlit run app.py "

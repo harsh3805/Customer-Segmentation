@@ -1,0 +1,28 @@
+Customer Segmentation Report
+
+Total Customers: "245"
+
+Cluster Insights:
+
+Cluster 0:
+High income and high spending customers.
+These are premium customers and should be targeted with exclusive offers.
+
+Cluster 1:
+Low income but high spending.
+Offer discounts and loyalty rewards.
+
+Cluster 2:
+High income but low spending.
+Potential customers — target with personalized marketing.
+
+Cluster 3:
+Low income and low spending.
+Low priority group.
+
+Cluster 4:
+Average customers.
+Maintain engagement with regular offers.
+
+Conclusion:
+This segmentation helps businesses improve marketing strategy, increase revenue, and target the right audience effectively.

@@ -1,0 +1,10 @@
+Cluster 0 → High income, high spending → Premium customers
+Cluster 1 → Low income, high spending → Discount-driven buyers
+Cluster 2 → High income, low spending → Potential customers
+Cluster 3 → Low income, low spending → Low priority
+Cluster 4 → Average customers → Regular engagement
+
+Business Recommendations:
+- Target premium customers with luxury offers
+- Use discounts for high-spending low-income group
+- Retarget low-spending customers with marketing campaigns
